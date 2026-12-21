@@ -1,0 +1,7 @@
+rules:
+  - id: insecure-dynamic-code-execution
+    message: Avoid eval() because it can execute untrusted input.
+    severity: ERROR
+    languages:
+      - javascript
+    pattern: eval($INPUT)

@@ -30,7 +30,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Run Semgrep security audit
-        run: semgrep scan --config p/security-audit --error .
+        run: semgrep scan --config p/security-audit --config .semgrep.yml --error .
 
   trivy:
     name: Trivy SCA

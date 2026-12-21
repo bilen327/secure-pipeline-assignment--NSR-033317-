@@ -17,5 +17,8 @@
   "bugs": {
     "url": "https://github.com/bilen327/secure-pipeline-assignment--NSR-033317-/issues"
   },
-  "homepage": "https://github.com/bilen327/secure-pipeline-assignment--NSR-033317-#readme"
+  "homepage": "https://github.com/bilen327/secure-pipeline-assignment--NSR-033317-#readme",
+  "dependencies": {
+    "lodash": "^4.17.21"
+  }
 }

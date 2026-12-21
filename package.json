@@ -19,6 +19,6 @@
   },
   "homepage": "https://github.com/bilen327/secure-pipeline-assignment--NSR-033317-#readme",
   "dependencies": {
-    "lodash": "^4.17.21"
+    "lodash": "^4.18.0"
   }
 }

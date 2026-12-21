@@ -1,0 +1,21 @@
+version: 1
+
+security_policy:
+  hard_gate:
+    name: Critical Vulnerability Gate
+    severity:
+      - CRITICAL
+    action: fail
+
+  soft_gate:
+    name: Medium and Low Vulnerability Gate
+    severity:
+      - MEDIUM
+      - LOW
+    action: warn
+
+  exceptions:
+    - vulnerability_id: CVE-2026-4800
+      reason: Temporary assignment exception for a documented vulnerability.
+      action: ignore
+      expires: 2027-01-21
